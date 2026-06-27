@@ -1,0 +1,16 @@
+{
+  "name": "greengram-recycling-website",
+  "version": "1.0.0",
+  "description": "GreenGram Recycling website with OpenAI-powered chatbot",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "latest",
+    "express": "latest",
+    "openai": "latest"
+  }
+}

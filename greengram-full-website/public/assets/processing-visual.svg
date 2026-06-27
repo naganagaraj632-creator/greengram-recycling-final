@@ -1,0 +1,17 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="620" rx="42" fill="url(#bg)"/>
+<rect x="84" y="104" width="732" height="410" rx="34" fill="#FFFFFF"/>
+<text x="122" y="167" font-family="Arial" font-size="40" font-weight="800" fill="#06351F">Recycle Processing</text>
+<text x="124" y="199" font-family="Arial" font-size="19" fill="#60756C">Washing, shredding and material recovery flow</text>
+<rect x="128" y="285" width="184" height="148" rx="22" fill="#E2F8E9"/>
+<rect x="358" y="250" width="184" height="183" rx="22" fill="#06351F"/>
+<rect x="588" y="285" width="184" height="148" rx="22" fill="#E2F8E9"/>
+<path d="M180 337C196 311 232 308 252 333C272 358 258 392 226 399C198 405 171 386 168 358" stroke="#0B8F4D" stroke-width="16" stroke-linecap="round"/>
+<path d="M454 289V400M405 344H503M420 310L488 378M488 310L420 378" stroke="#7ED957" stroke-width="14" stroke-linecap="round"/>
+<circle cx="650" cy="346" r="24" fill="#0B8F4D"/><circle cx="699" cy="341" r="18" fill="#7ED957"/><circle cx="677" cy="386" r="20" fill="#2663EB"/><circle cx="731" cy="388" r="13" fill="#FACC15"/>
+<text x="174" y="473" font-family="Arial" font-size="22" font-weight="800" fill="#06351F">Wash</text>
+<text x="403" y="473" font-family="Arial" font-size="22" font-weight="800" fill="#06351F">Shred</text>
+<text x="628" y="473" font-family="Arial" font-size="22" font-weight="800" fill="#06351F">Flakes</text>
+<path d="M315 356H350M545 356H580" stroke="#0B8F4D" stroke-width="10" stroke-linecap="round"/>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="900" y2="620"><stop stop-color="#E2F8E9"/><stop offset="1" stop-color="#C9F7D6"/></linearGradient></defs>
+</svg>

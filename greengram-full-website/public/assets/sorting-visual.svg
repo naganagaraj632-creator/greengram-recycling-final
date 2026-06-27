@@ -1,0 +1,28 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="620" rx="42" fill="url(#bg)"/>
+<circle cx="735" cy="105" r="94" fill="#7ED957" fill-opacity="0.18"/>
+<circle cx="122" cy="525" r="118" fill="#0B8F4D" fill-opacity="0.13"/>
+<rect x="70" y="78" width="760" height="470" rx="34" fill="#F8FFF9"/>
+<rect x="108" y="118" width="684" height="88" rx="26" fill="#E2F8E9"/>
+<text x="138" y="159" font-family="Arial" font-size="32" font-weight="800" fill="#06351F">Smart Sorting Workflow</text>
+<text x="140" y="188" font-family="Arial" font-size="18" fill="#60756C">Separate waste correctly before recycling</text>
+<rect x="106" y="255" width="190" height="205" rx="24" fill="#17A34A"/>
+<rect x="355" y="255" width="190" height="205" rx="24" fill="#2663EB"/>
+<rect x="604" y="255" width="190" height="205" rx="24" fill="#FACC15"/>
+<rect x="130" y="232" width="142" height="34" rx="14" fill="#0B3F2F"/>
+<rect x="379" y="232" width="142" height="34" rx="14" fill="#0B3F2F"/>
+<rect x="628" y="232" width="142" height="34" rx="14" fill="#0B3F2F"/>
+<text x="149" y="504" font-family="Arial" font-size="25" font-weight="800" fill="#06351F">Organic</text>
+<text x="386" y="504" font-family="Arial" font-size="25" font-weight="800" fill="#06351F">Recyclable</text>
+<text x="650" y="504" font-family="Arial" font-size="25" font-weight="800" fill="#06351F">Plastic</text>
+<path d="M188 314C188 286 221 272 240 292C263 315 247 360 202 376C157 360 141 315 164 292C173 282 188 286 188 314Z" fill="#E8FFE9"/>
+<path d="M438 326C444 303 469 292 488 305C508 319 510 349 491 368C469 391 431 383 420 353" stroke="#E8F4FF" stroke-width="17" stroke-linecap="round"/>
+<path d="M478 302L495 306L490 323" stroke="#E8F4FF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="680" y="310" width="58" height="118" rx="18" fill="#FFF8D4"/>
+<rect x="690" y="285" width="38" height="34" rx="10" fill="#FFF8D4"/>
+<circle cx="160" cy="236" r="16" fill="#7ED957"/>
+<circle cx="310" cy="228" r="12" fill="#0B8F4D"/>
+<circle cx="575" cy="226" r="14" fill="#2663EB"/>
+<circle cx="788" cy="219" r="11" fill="#FACC15"/>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="900" y2="620"><stop stop-color="#07351F"/><stop offset="1" stop-color="#0B8F4D"/></linearGradient></defs>
+</svg>
